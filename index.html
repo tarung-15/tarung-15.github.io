@@ -1,0 +1,21 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+  <meta name="description" content="Tarun G — Computer Science and Data Science graduate building full-stack applications and AI-powered solutions.">
+  <meta name="theme-color" content="#090b0e"><title>Tarun G | Developer Portfolio</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet"><link rel="stylesheet" href="styles.css">
+</head>
+<body>
+<header class="topbar"><button class="theme" id="themeToggle" aria-label="Toggle light and dark theme">☼</button><a class="brand" href="#home">TG<span>.</span></a><button class="hamburger" id="hamburger" aria-label="Open navigation">☰</button><nav id="nav"><a href="#about">About Me</a><a href="#experience">Experience</a><a href="#projects">Projects</a><a href="#education">Education</a><a href="#contact">Contact</a></nav></header>
+<main>
+<section class="hero" id="home"><svg class="wave" viewBox="0 0 1600 650" preserveAspectRatio="none" aria-hidden="true"><defs><linearGradient id="waveGrad" x1="0" y1="0" x2="1" y2="0"><stop stop-color="#ec00df"/><stop offset=".48" stop-color="#a014ff"/><stop offset="1" stop-color="#5b36ff"/></linearGradient></defs><g id="wavePaths" fill="none" stroke="url(#waveGrad)" stroke-width="2"></g></svg><div class="hero-inner"><div class="socials" id="heroSocials"></div><p class="eyebrow">HELLO, I'M</p><h1 id="heroName">Tarun G</h1><p class="hero-role" id="heroHeadline"></p><div class="hero-buttons"><a class="btn" href="#projects">Explore Projects <span>↘</span></a></div><p class="hero-location" id="heroLocation"></p></div><a class="scroll-hint" href="#about">SCROLL TO EXPLORE ↓</a></section>
+<section class="section about" id="about"><div class="section-title"><span>01</span><h2>About Me</h2></div><div class="about-layout"><div class="about-copy"><h3 id="aboutGreeting">Hello, I'm Tarun</h3><p id="aboutText"></p><p id="aboutMore"></p></div><div class="profile-orb" id="profileOrb"><img id="profilePhoto" class="profile-photo" alt="Tarun G profile photo" hidden><div class="orb-initials" id="orbInitials">TG</div></div></div></section>
+<section class="section" id="skills"><div class="section-title"><span>02</span><h2>Skills & Technologies</h2></div><div id="skillsGrid" class="skills-grid"></div></section>
+<section class="section" id="experience"><div class="section-title"><span>03</span><h2>Experience</h2></div><div id="experienceList" class="timeline"></div></section>
+<section class="section" id="projects"><div class="section-title"><span>04</span><h2>Personal Projects</h2><p>Selected work and public repositories from my development journey.</p></div><div class="project-toolbar"><input id="projectSearch" type="search" placeholder="Search projects or technologies…" aria-label="Search projects"><span id="projectCount"></span></div><div id="projectGrid" class="project-grid"></div><div class="github-more"><div><h3>Explore all my GitHub work</h3><p id="repoStatus">Loading public repositories from GitHub…</p></div><a class="btn outline" id="allRepos" href="https://github.com/tarung-15?tab=repositories" target="_blank" rel="noopener">View all repositories ↗</a></div></section>
+<section class="section" id="education"><div class="section-title"><span>05</span><h2>Education & Achievements</h2></div><div id="educationCard" class="education-card"></div><ul id="achievements" class="achievement-list"></ul></section>
+<section class="section contact" id="contact"><div class="section-title"><span>06</span><h2>Contact Me</h2></div><p>Have an opportunity or a project in mind? Feel free to reach out directly.</p><div class="contact-details" id="contactDetails"></div></section>
+</main><footer><div id="footerSocials"></div><p>Built with care by <b>Tarun</b> · © <span id="year"></span></p><a href="#home">Back to top ↑</a></footer>
+<script src="data.js"></script><script src="script.js"></script></body></html>
