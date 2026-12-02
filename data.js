@@ -20,7 +20,7 @@ const portfolioData = {
   ],
   skills: [
     { title: "Programming Languages", items: ["Java", "Python", "JavaScript", "SQL"] },
-    { title: "Core Fundamentals", items: ["Data Structures & Algorithms", "OOP", "SDLC", "Agile", "Scrum"] },
+    { title: "Core Fundamentals", items: ["Data Structures & Algorithms", "OOP", "SDLC", "Agile", "Scrum", "DBMS", "OS"] },
     { title: "Frontend Development", items: ["HTML5", "CSS3", "React.js", "Bootstrap", "EJS"] },
     { title: "Backend Development", items: ["Node.js", "Express.js", "Django", "Django REST Framework", "REST APIs", "MVC"] },
     { title: "Databases", items: ["MySQL", "PostgreSQL", "MongoDB", "SQLite"] },
