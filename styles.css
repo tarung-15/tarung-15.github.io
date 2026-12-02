@@ -66,3 +66,40 @@
   .hero h1{font-size:46px}
   nav{padding:18px}
 }
+
+/* Updated portfolio: recruiter-friendly actions, readable cards and accessible controls. */
+.availability{display:inline-flex;align-items:center;gap:8px;margin:0 0 18px;padding:5px 12px;border:1px solid #32634f;border-radius:20px;background:#13271f;color:#b4e8c9;font-size:12px;font-weight:700;letter-spacing:.25px}
+.availability::before{content:"";width:7px;height:7px;background:#74d99f;border-radius:50%}
+.nav-resume{color:#cda6ff;border-bottom:1px solid #a36aff}
+.subheading{font-size:18px;margin:28px 0 10px}
+.achievement-list{margin-top:10px}
+.certification-grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:12px}
+.certification-card{padding:18px 20px;border:1px solid var(--line);border-radius:10px;background:var(--panel)}
+.certification-card h4{font-size:15px;margin:0 0 3px;color:var(--text)}
+.certification-card p{font-size:13px;margin:0;color:var(--muted)}
+.timeline-card .entry-context{font-size:12px;font-weight:600;color:#524066;margin:8px 0 10px}
+.timeline-card .date{color:#56515e}
+.timeline-card li{font-size:14px;line-height:1.6;margin:7px 0}
+.skill-card{min-width:0}
+.skill-card h3{line-height:1.4}
+.project-card{display:flex;flex-direction:column;min-width:0}
+.project-content{display:flex;flex-direction:column;flex:1}
+.project-content p{min-height:0}
+.project-links{margin-top:auto;padding-top:18px}
+.project-toolbar input{width:100%;padding:12px 14px;font:inherit;font-size:14px;color:var(--text);background:var(--panel);border:1px solid var(--line);border-radius:8px}
+:focus-visible{outline:2px solid #aa71ff;outline-offset:4px}
+body.light .btn.outline,body.light .socials a{color:#332049;border-color:#8059af}
+body.light .hero-location,body.light .eyebrow,body.light .scroll-hint{color:#60516e}
+body.light .wave{opacity:.24}
+body.light .skill-card h3,body.light .about-layout h3,body.light .cgpa,body.light .section-title>span,body.light .project-content small,body.light .project-links a,body.light #footerSocials a{color:#6a28b3}
+body.light .project-tech span,body.light .achievement-list{color:#49414f}
+body.light .availability{color:#1d6243;background:#e7f6ec;border-color:#a2d4b6}
+body.light footer{color:#60576a;border-color:var(--line)}
+@media(max-width:850px){
+  .topbar{height:60px;padding:0 18px;gap:12px}
+  .brand{display:block}.hamburger{display:block;margin-left:auto}
+  nav{display:none;position:absolute;top:60px;left:0;right:0;margin:0;background:#0b0e14;padding:20px;flex-direction:column;gap:16px;border-bottom:1px solid #333}
+  nav.open{display:flex}body.light nav{background:#fff;border-color:var(--line)}
+}
+@media(max-width:600px){.certification-grid{grid-template-columns:1fr}.project-toolbar input{font-size:16px}.hero-buttons .btn{padding:11px 16px;gap:8px}.contact-details a{max-width:100%;overflow-wrap:anywhere}.section-title p{margin-left:0}.hero-role{margin-bottom:14px}}
+@media(prefers-reduced-motion:reduce){*,*::before,*::after{scroll-behavior:auto!important;transition:none!important;animation:none!important}}
